@@ -5,8 +5,8 @@
   "description": "Local receiver for Finyra B2B outgoing webhooks",
   "type": "module",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js"
+    "start": "node init && node server.js",
+    "dev": "node init && node --watch server.js"
   },
   "engines": {
     "node": ">=18"
